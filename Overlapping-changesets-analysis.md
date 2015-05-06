@@ -1,3 +1,5 @@
+Some first analysis on issue [#10](https://github.com/nrenner/achavi/issues/10).
+
 ## Changesets metadata dump DB setup
 
 Some random notes:
