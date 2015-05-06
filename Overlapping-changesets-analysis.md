@@ -73,3 +73,42 @@ not showing both created notes because they were moved in 27169302
   27173861 2014-12-02 08:57:14 - 2014-12-02 08:57:15 iD (tag added)
   27173891 2014-12-02 08:59:29 - 2014-12-02 08:59:30 iD (tags added)
  ```
+
+## Statistics
+
+for random day 2014-12-02
+
+```
+-- num changesets
+select count(*)
+  from osm_changeset
+ where created_at between date '2014-12-02' and date '2014-12-03'
+
+= 21973
+
+
+-- num changesets >= 1h
+select count(*)
+  from osm_changeset
+ where created_at between date '2014-12-02' and date '2014-12-03'
+   and (closed_at - created_at) >= '01:00:00'::interval
+
+= 2322
+
+
+-- editor stats >= 1h
+select editor, count(*) from (
+    select id, user_name, created_at, closed_at, closed_at - created_at duration, split_part(tags->'created_by', ' ', 1) editor
+      from osm_changeset
+     where created_at between date '2014-12-02' and date '2014-12-03'
+       and (closed_at - created_at) >= '01:00:00'::interval
+ ) as x
+ group by editor
+ order by count(*) desc
+
+=
+"Potlatch";1559
+"iD";264
+"JOSM/1.5";156
+"Merkaartor";119
+```
