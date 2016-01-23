@@ -60,13 +60,13 @@ uploads: 2015-01-01T06:21:58 - 2015-01-01T08:37:23 (timeout, no overlap)
 27836138 2015-01-01 08:50:20 - 2015-01-01 12:00:48 = 03:10:28
  ```
 
-* 27169290 (all same user)  
+* 27169290 (all same user), see details in [[CS 27169290]]  
  ```
   27169290 2014-12-02 00:01:56 - 2014-12-02 01:02:13 Potlatch
            2014-12-02 00:02:13 last change (timeout, no overlap)
   27169302 2014-12-02 00:02:35 - 2014-12-02 00:02:35 iD
  ```
-not showing both created notes because they were moved in 27169302
+Not showing both created notes because they were moved in 27169302.
 
 * 27173853 (all same user)  
  ```
