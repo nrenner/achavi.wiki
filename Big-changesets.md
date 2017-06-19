@@ -16,7 +16,7 @@
 | [45639229](http://www.openstreetmap.org/changeset/45639229) |     0.0032115 |  2:12:32 |   50000 |     0 |  0 | 50000 | |
 | [45579952](http://www.openstreetmap.org/changeset/45579952) |     0.1055778 | 18:01:10 |   50001 |  1972 |  0 | 48029 | |
 
-See [[Big changesets - queries]]
+See [[Big changesets queries]]
 
 Way/relation/node counts manually from osm.org/changeset page.
 
