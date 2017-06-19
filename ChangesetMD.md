@@ -12,6 +12,10 @@
 - `python changesetmd.py -d changesets -c -g`
 - `python changesetmd.py -d changesets -f changesets-latest.osm.bz2 -g`
 
+## Links
+
+- [Mapping the Meta - Toby Murray - SotM US 2016](http://stateofthemap.us/2016/mapping-the-meta/)
+
 ## Limit changesets by date
 
 ### Osmium Tool
