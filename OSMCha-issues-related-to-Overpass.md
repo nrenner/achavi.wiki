@@ -1,5 +1,3 @@
-# OSMCha issues related to Overpass
-
 ## Object versions in multiple diffs -> wrong comparison
 
 - [#230 Multiple object versions in one changeset](https://github.com/mapbox/osmcha-frontend/issues/230)
