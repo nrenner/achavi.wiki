@@ -3,9 +3,11 @@
 - adiff query with large bbox/time range takes too long (timeout)
   - [#322 Optimize runtime and memory footprint of augmented diff queries](https://github.com/drolbr/Overpass-API/issues/322)
 - adiff and minutely augmented diffs contain delta (no in-between versions) instead of full history, unlike [OSM minutely diffs](https://wiki.openstreetmap.org/wiki/Planet.osm/diffs#Minutely,_Hourly,_or_Daily_diffs)
-- [#686 Timeline misses versions with same timestamp](https://github.com/drolbr/Overpass-API/issues/686)
-  - > to deliver all version of a given object [...] is not on the mission statement for Overpass API
+- unable to query an object version when a later version has the same timestamp (both edited in the same second), by design
+  - [#686 Timeline misses versions with same timestamp](https://github.com/drolbr/Overpass-API/issues/686)
+  - > to deliver all version of a given object [...] is not on the mission statement for Overpass API  
     > Overpass API is designed around time slices and not object's life cycles.
+
     https://dev.overpass-api.de/blog/sliced_time_and_space.html#timeline
 - minutely augmented diffs aligned by date instead of transaction id, unlike [OSM minutely diffs](https://wiki.openstreetmap.org/wiki/Planet.osm/diffs#Minutely,_Hourly,_or_Daily_diffs)
     - [#346 cached augmented diffs differ from on-demand adiffs](https://github.com/drolbr/Overpass-API/issues/346)
