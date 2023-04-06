@@ -1,12 +1,13 @@
 ## Potential improvements
 
 - [mmd-osm/Overpass-API: Performance optimized Overpass API fork](https://github.com/mmd-osm/Overpass-API)
-  - `(changed!{changeset id})` filter ([Overpass-API#322 Optimize runtime and memory footprint of augmented diff queries](https://github.com/drolbr/Overpass-API/issues/322#issuecomment-450193697))
+  - `(changed!{changeset id})` filter
+    - [Overpass-API#322 Optimize runtime and memory footprint of augmented diff queries](https://github.com/drolbr/Overpass-API/issues/322#issuecomment-450193697)
   - would at least fix client-side fallback query timeouts
   - could maybe also replace S3 JSON storage with client-side live queries, as it seems to support all large bbox and time span changesets, e.g.
     - https://dev.overpass-api.de/achavi/?changeset=134140877 - 4 s (10 deg², 215 seconds, 8674 changes)
     - https://dev.overpass-api.de/achavi/?changeset=45656403 - 38 s (35026 deg², 9 hours, 42451 changes)
-- long changesets with multiple uploads (for live adiff query per changeset):
+- for long changesets with multiple uploads (for live adiff query per changeset):
   - cluster edit timestamps into multiple time ranges (uploads) as key-value store -> multiple queries for clusters
   - or, for changesets > 1 hour (potentially auto-close after timeout): query duration minus 1h first and see if changes_count matches 
 
@@ -32,7 +33,7 @@ These are some loose links and ideas I collected over time. All would need to be
 --
 
 - own OSM API DB schema with full history
-  - + cgimap?
+  - cgimap?
     - [changeset download](https://wiki.openstreetmap.org/wiki/API_v0.6#Download:_GET_/api/0.6/changeset/#id/download) + [multi fetch with versions](https://wiki.openstreetmap.org/wiki/API_v0.6#Multi_fetch:_GET_/api/0.6/[nodes|ways|relations]?#parameters)
     - [way/:id/full/history - openstreetmap-website#130](https://github.com/openstreetmap/openstreetmap-website/issues/130#issuecomment-537616760) + version?
   - potential optimizations
