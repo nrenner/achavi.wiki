@@ -13,3 +13,6 @@
     - [#346 cached augmented diffs differ from on-demand adiffs](https://github.com/drolbr/Overpass-API/issues/346)
 - adiff query with changeset `created_at` and `closed_at` time range misses edits when OSM API and DB clocks are out of sync
   - [#410 Result achavi edits empty](https://github.com/drolbr/Overpass-API/issues/410)
+- no attic data before September 2012
+  - [Overpass API/Overpass QL - Date – OpenStreetMap Wiki](https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL#Date)
+  - [#199 Attic data cutoff](https://github.com/drolbr/Overpass-API/issues/199)
