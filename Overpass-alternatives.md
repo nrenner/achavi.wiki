@@ -52,6 +52,8 @@ These are some loose links and ideas I collected over time. All would need to be
   - https://hotosm.github.io/underpass/pages.html
   - https://galaxy.hotosm.org/
 - [GIScience/oshdb: OpenStreetMap History Analysis](https://github.com/GIScience/oshdb)
+  - [oshdb#38 [WIP] Updater](https://github.com/GIScience/oshdb/issues/38)
+  - [oshdb#380 [oshdb-filter] allow filtering by changeset id and (optionally) contributor id](https://github.com/GIScience/oshdb/pull/380)
 - [osmlab/atlas](https://github.com/osmlab/atlas) - OSM in memory
   - https://github.com/osmlab/atlas/tree/dev/src/main/java/org/openstreetmap/atlas/geography/atlas/raw/creation#README.md
 - [protomaps/OSMExpress: Fast database file format for OpenStreetMap](https://github.com/protomaps/OSMExpress)
